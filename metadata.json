@@ -1,0 +1,5 @@
+{
+  "name": "CalcAI Mobile",
+  "description": "Uma calculadora moderna com design mobile-first, inspirada no iOS, integrando funções matemáticas padrão e resolução de problemas complexos via Inteligência Artificial.",
+  "requestFramePermissions": []
+}
